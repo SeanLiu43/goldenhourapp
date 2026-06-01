@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>12</integer>
+	<key>logs</key>
+	<dict>
+		<key>52B57DB4-3892-406F-8AF2-626AB621204A</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>52B57DB4-3892-406F-8AF2-626AB621204A.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>GoldenHour project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>GoldenHour</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Testing project GoldenHour with scheme GoldenHour</string>
+			<key>timeStartedRecording</key>
+			<real>801972520.77471495</real>
+			<key>timeStoppedRecording</key>
+			<real>801972525.092224</real>
+			<key>title</key>
+			<string>Testing project GoldenHour with scheme GoldenHour</string>
+			<key>uniqueIdentifier</key>
+			<string>52B57DB4-3892-406F-8AF2-626AB621204A</string>
+		</dict>
+		<key>B1F0D750-EB2F-486E-91A5-0311DF3EEB41</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>B1F0D750-EB2F-486E-91A5-0311DF3EEB41.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>GoldenHour project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>GoldenHour</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Testing project GoldenHour with scheme GoldenHour</string>
+			<key>timeStartedRecording</key>
+			<real>801974515.38063896</real>
+			<key>timeStoppedRecording</key>
+			<real>801974518.03613305</real>
+			<key>title</key>
+			<string>Testing project GoldenHour with scheme GoldenHour</string>
+			<key>uniqueIdentifier</key>
+			<string>B1F0D750-EB2F-486E-91A5-0311DF3EEB41</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

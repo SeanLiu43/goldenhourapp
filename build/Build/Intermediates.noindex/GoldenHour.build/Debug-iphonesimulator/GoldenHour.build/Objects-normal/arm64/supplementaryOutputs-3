@@ -1,0 +1,23 @@
+{
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHour/App/GoldenHourApp.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/GoldenHourApp.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/GoldenHourApp.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/GoldenHourApp.dia",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/GoldenHourApp.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/GoldenHourApp.swiftdeps"
+  },
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHour/DesignSystem/GlassCard.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/GlassCard.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/GlassCard.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/GlassCard.dia",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/GlassCard.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/GlassCard.swiftdeps"
+  },
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHour/Features/Forecast/ForecastViewModel.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/ForecastViewModel.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/ForecastViewModel.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/ForecastViewModel.dia",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/ForecastViewModel.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/ForecastViewModel.swiftdeps"
+  }
+}

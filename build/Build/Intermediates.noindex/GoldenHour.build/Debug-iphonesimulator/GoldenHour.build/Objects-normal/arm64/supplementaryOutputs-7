@@ -1,0 +1,23 @@
+{
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHour/Core/Rating/RatingEngine.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RatingEngine.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RatingEngine.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RatingEngine.dia",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RatingEngine.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RatingEngine.swiftdeps"
+  },
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHour/DesignSystem/RatingView.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RatingView.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RatingView.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RatingView.dia",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RatingView.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RatingView.swiftdeps"
+  },
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHour/Features/Root/RootTabView.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RootTabView.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RootTabView.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RootTabView.dia",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RootTabView.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/RootTabView.swiftdeps"
+  }
+}

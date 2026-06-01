@@ -1,0 +1,23 @@
+{
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHour/Core/Models/SavedLocation.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SavedLocation.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SavedLocation.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SavedLocation.dia",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SavedLocation.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SavedLocation.swiftdeps"
+  },
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHour/Features/Locations/SearchLocationView.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SearchLocationView.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SearchLocationView.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SearchLocationView.dia",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SearchLocationView.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SearchLocationView.swiftdeps"
+  },
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHour/Features/Settings/SettingsView.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SettingsView.dia",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHour.build/Objects-normal/arm64/SettingsView.swiftdeps"
+  }
+}

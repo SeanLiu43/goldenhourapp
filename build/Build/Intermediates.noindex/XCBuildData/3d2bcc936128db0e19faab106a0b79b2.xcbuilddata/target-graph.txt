@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'GoldenHourTests' in project 'GoldenHour'
+➜ Explicit dependency on target 'GoldenHour' in project 'GoldenHour'
+Target 'GoldenHour' in project 'GoldenHour' (no dependencies)

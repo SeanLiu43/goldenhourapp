@@ -1,0 +1,888 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06B367250343D798F9433E00 /* SkyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C49B7C5ACDC3620D7F402EF1 /* SkyView.swift */; };
+		07BD201DC70EB8AE39F97427 /* WeatherLoadState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4FC2752CE781DB73838813D /* WeatherLoadState.swift */; };
+		07DCC8E5596167AB65E283FF /* ForecastBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3171E7B851739FF4531EBD5A /* ForecastBuilder.swift */; };
+		09FA9FE616E01962EA75A716 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B60CF19C673F44DCF795DE /* Theme.swift */; };
+		0AB9B987C543943332389974 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F27C92E81500EC15D002B5F /* OnboardingView.swift */; };
+		0B5F0E432814DE087D73F609 /* SkyPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45D5A58EBB9F3A922182F32C /* SkyPhase.swift */; };
+		0E382CDE3BB2A2226D10F8EB /* SavedLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A914E5A5ED562FC844696A /* SavedLocation.swift */; };
+		10ED418A8BAB4D855362959C /* RatingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF53A2D179BE6F8A440A02BC /* RatingView.swift */; };
+		110A935C0FF7D2BD957ADDEF /* GoldenHourWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50E27D824C6F5467524AA7AF /* GoldenHourWidget.swift */; };
+		116D085A60ADC499BDBC63D2 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95C829659685D14C69ACF43F /* RootTabView.swift */; };
+		11E12EB5634625D0723A15F0 /* ForecastDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 273745AC4A5F7CF1E9B17A88 /* ForecastDay.swift */; };
+		1445239A434039CD5582DA1C /* SolarCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1B3D3BF7742A70CE97FEB2C /* SolarCalculator.swift */; };
+		17464C7F2CE872266A60910D /* LocationProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DC70EDBEB3A01518F789D8C /* LocationProvider.swift */; };
+		1796EF2758107A807A82E4B4 /* OpenMeteoClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A12746A4C779AC7A88611AE4 /* OpenMeteoClient.swift */; };
+		17FB2BC8FA1CA54A639332DB /* TimeFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8FD3F09D7A1CBA5DEDB727F /* TimeFormat.swift */; };
+		1BBAC8CDB48732CCB39917EF /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8873AC64392339582D9249CC /* AppStore.swift */; };
+		25D3A95871164FBE5456315F /* OpenMeteoClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A12746A4C779AC7A88611AE4 /* OpenMeteoClient.swift */; };
+		3768E5F00AD6826A969CC2FB /* NotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58296761A38BB7F8CBB07CD1 /* NotificationScheduler.swift */; };
+		39BC9B025857EA310B1F6319 /* TimeFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8FD3F09D7A1CBA5DEDB727F /* TimeFormat.swift */; };
+		41A74EBD11F6CB2583DEED61 /* LocationDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2B42F0F55243F1D3D7C9C00 /* LocationDetailView.swift */; };
+		4833B3F6825BB1E9D7886F2D /* SearchLocationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58F370CC0616227549D4746A /* SearchLocationView.swift */; };
+		4CA6F9815009D0A933529AB3 /* LightRating.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BA2EB2D73CB9D31470BC6D5 /* LightRating.swift */; };
+		532E2B58287F5205A9976311 /* RatingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13129FA0D2770CC4888F8B47 /* RatingEngine.swift */; };
+		59E0FE548F28D5AC87A1194E /* LocationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121B7101A8573712883D7550 /* LocationsView.swift */; };
+		5DC79F4A6EF6BE18F2A4089A /* DayPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 752968BA2902780443A7ED9D /* DayPlan.swift */; };
+		5E3BEA2F86A647F5C5A47B87 /* SkyPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45D5A58EBB9F3A922182F32C /* SkyPhase.swift */; };
+		62E8874F4F52A44BD4950588 /* RatingEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F956FB50655A67D56182320 /* RatingEngineTests.swift */; };
+		65C111497C3B05121A1AB5DD /* NotificationSchedulerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22C3ACFE067CBF6DB5127E4E /* NotificationSchedulerTests.swift */; };
+		6A1F8EDB0111C0A45E2DCCC5 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE80664E4080E353863DC37E /* GlassCard.swift */; };
+		6DF6470B253838E73AD0F781 /* NotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58296761A38BB7F8CBB07CD1 /* NotificationScheduler.swift */; };
+		6FB7CD062962A589EF7102A5 /* GoldenHourApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F59016B18E2A0C0EF551925 /* GoldenHourApp.swift */; };
+		7183AD1B22298CE61896C85C /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 825B32AD172DDE9A369EFE42 /* WidgetSnapshot.swift */; };
+		7A3D8C1036277D2ECF8CD191 /* SkyPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 663D7FD6054A18ACADFFD487 /* SkyPalette.swift */; };
+		7BBF881C3377E2E79FE133B0 /* SolarCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC58C7A4F367A2B28CBD08A1 /* SolarCalculatorTests.swift */; };
+		7C1E3B849123DE9B8B4B4FDB /* ForecastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FAD2BA1FF40D7B24D7DA96A /* ForecastView.swift */; };
+		8367575BB3FBEEBB51221A9A /* PageHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5B769C96832DD10BD1D621 /* PageHeader.swift */; };
+		864721C8CA9255FF6DA8D3FE /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 825B32AD172DDE9A369EFE42 /* WidgetSnapshot.swift */; };
+		928DC9690A089907AE0E597F /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E25AEA7B1D6199C342C32573 /* AppSettings.swift */; };
+		92AE8A97C2E00D78206B688F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B60CF19C673F44DCF795DE /* Theme.swift */; };
+		992EBBD9D5F30EB99F07C19E /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D99DAB0A6DE71C24DF64565 /* TodayView.swift */; };
+		9B8C1553513ACEEE196FF89E /* SavedLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A914E5A5ED562FC844696A /* SavedLocation.swift */; };
+		9CB14872C8826A12485FE58A /* ForecastViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 056884DD434CFC8380C1EFF0 /* ForecastViewModel.swift */; };
+		A073CC741C6D9087CEF8657B /* WeatherSummaryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F33A3E72C700EA1B8055488A /* WeatherSummaryCard.swift */; };
+		A4E499479936982F05B15164 /* PlaceDayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60CEC065C845F7C4730FE649 /* PlaceDayViewModel.swift */; };
+		A61743036C1D781A1B78C79C /* WeatherSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52B1EC6379D69647860A153E /* WeatherSnapshot.swift */; };
+		ACC962B7A278D10600DC4B75 /* SunEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 934BD3FC78EF8098FF711510 /* SunEvent.swift */; };
+		B82F0F04D43A34315F717171 /* DayPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 752968BA2902780443A7ED9D /* DayPlan.swift */; };
+		BCFD98E8A087CFD44035A597 /* GoldenHourWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 33798579004E72605665F24B /* GoldenHourWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BD9CB4D7A1D4B4D419ABD42C /* LightRating.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BA2EB2D73CB9D31470BC6D5 /* LightRating.swift */; };
+		C25C7211B60A060CA33E5F55 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E25AEA7B1D6199C342C32573 /* AppSettings.swift */; };
+		CADDB17C4617846109A8EDF8 /* WeatherSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52B1EC6379D69647860A153E /* WeatherSnapshot.swift */; };
+		CE610BACF39494BC673A7D0E /* SkyPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 663D7FD6054A18ACADFFD487 /* SkyPalette.swift */; };
+		CEA02365746D0FFC2699A4CC /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8873AC64392339582D9249CC /* AppStore.swift */; };
+		CEF64A889B0FE6F58367CC63 /* HeroCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C2385E615E97AFC2AD4548 /* HeroCard.swift */; };
+		CF6E0F929F22DB525E28194E /* LocationProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DC70EDBEB3A01518F789D8C /* LocationProvider.swift */; };
+		CFF78C123A74408C721CF89E /* PageHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5B769C96832DD10BD1D621 /* PageHeader.swift */; };
+		D07DBB6DBDE4A6E26BDE7DF8 /* RatingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13129FA0D2770CC4888F8B47 /* RatingEngine.swift */; };
+		D7DCF767393DC17D9A277289 /* RatingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF53A2D179BE6F8A440A02BC /* RatingView.swift */; };
+		D81808CF96F24E06E0DC6AA9 /* SolarCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1B3D3BF7742A70CE97FEB2C /* SolarCalculator.swift */; };
+		DA61E5A27A569E3EA3606B2B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D63C1A0F14A5AB1A0687DDB /* SettingsView.swift */; };
+		DC36EC1D544F580C3F1E51F4 /* SunEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 934BD3FC78EF8098FF711510 /* SunEvent.swift */; };
+		DF0E2CF5B0C9D51F4DEA7A75 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE80664E4080E353863DC37E /* GlassCard.swift */; };
+		EB967C450FB45BF40EE516EB /* ForecastBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3171E7B851739FF4531EBD5A /* ForecastBuilder.swift */; };
+		F86859BDE42F0BB4290932FA /* TimelineList.swift in Sources */ = {isa = PBXBuildFile; fileRef = C106C0135239B3F812EA615F /* TimelineList.swift */; };
+		FDF2B19E89ABE45C7DAD52C4 /* SkyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C49B7C5ACDC3620D7F402EF1 /* SkyView.swift */; };
+		FE99ADE2D861FFC92D130961 /* ForecastDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 273745AC4A5F7CF1E9B17A88 /* ForecastDay.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		668073A77260CF93F0F455A5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 53263DD71922356D140FE775 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 267DC7A8A6FA4DAD4B908B6B;
+			remoteInfo = GoldenHourWidgetsExtension;
+		};
+		DAB0EC15882E0F983979E591 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 53263DD71922356D140FE775 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 18D8624F5905E13718CF3786;
+			remoteInfo = GoldenHour;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1B08751BB62666B45E2C773A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BCFD98E8A087CFD44035A597 /* GoldenHourWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		056884DD434CFC8380C1EFF0 /* ForecastViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastViewModel.swift; sourceTree = "<group>"; };
+		0F956FB50655A67D56182320 /* RatingEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingEngineTests.swift; sourceTree = "<group>"; };
+		0FAD2BA1FF40D7B24D7DA96A /* ForecastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastView.swift; sourceTree = "<group>"; };
+		1058C10DBF0A707047763B3B /* GoldenHour.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GoldenHour.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		10B60CF19C673F44DCF795DE /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		121B7101A8573712883D7550 /* LocationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationsView.swift; sourceTree = "<group>"; };
+		13129FA0D2770CC4888F8B47 /* RatingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingEngine.swift; sourceTree = "<group>"; };
+		18210955FFBD05ABF10EB657 /* GoldenHour.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GoldenHour.entitlements; sourceTree = "<group>"; };
+		1D63C1A0F14A5AB1A0687DDB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		22C3ACFE067CBF6DB5127E4E /* NotificationSchedulerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSchedulerTests.swift; sourceTree = "<group>"; };
+		23C2385E615E97AFC2AD4548 /* HeroCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroCard.swift; sourceTree = "<group>"; };
+		273745AC4A5F7CF1E9B17A88 /* ForecastDay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastDay.swift; sourceTree = "<group>"; };
+		3171E7B851739FF4531EBD5A /* ForecastBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastBuilder.swift; sourceTree = "<group>"; };
+		33798579004E72605665F24B /* GoldenHourWidgetsExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = GoldenHourWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		45D5A58EBB9F3A922182F32C /* SkyPhase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyPhase.swift; sourceTree = "<group>"; };
+		50E27D824C6F5467524AA7AF /* GoldenHourWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldenHourWidget.swift; sourceTree = "<group>"; };
+		52B1EC6379D69647860A153E /* WeatherSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherSnapshot.swift; sourceTree = "<group>"; };
+		58296761A38BB7F8CBB07CD1 /* NotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationScheduler.swift; sourceTree = "<group>"; };
+		58F370CC0616227549D4746A /* SearchLocationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchLocationView.swift; sourceTree = "<group>"; };
+		60CEC065C845F7C4730FE649 /* PlaceDayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceDayViewModel.swift; sourceTree = "<group>"; };
+		663D7FD6054A18ACADFFD487 /* SkyPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyPalette.swift; sourceTree = "<group>"; };
+		6DC70EDBEB3A01518F789D8C /* LocationProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationProvider.swift; sourceTree = "<group>"; };
+		6F27C92E81500EC15D002B5F /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		752968BA2902780443A7ED9D /* DayPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayPlan.swift; sourceTree = "<group>"; };
+		7D99DAB0A6DE71C24DF64565 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		825B32AD172DDE9A369EFE42 /* WidgetSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshot.swift; sourceTree = "<group>"; };
+		85A914E5A5ED562FC844696A /* SavedLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedLocation.swift; sourceTree = "<group>"; };
+		8873AC64392339582D9249CC /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		8BA2EB2D73CB9D31470BC6D5 /* LightRating.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightRating.swift; sourceTree = "<group>"; };
+		8F59016B18E2A0C0EF551925 /* GoldenHourApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldenHourApp.swift; sourceTree = "<group>"; };
+		934BD3FC78EF8098FF711510 /* SunEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunEvent.swift; sourceTree = "<group>"; };
+		95C829659685D14C69ACF43F /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		A12746A4C779AC7A88611AE4 /* OpenMeteoClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenMeteoClient.swift; sourceTree = "<group>"; };
+		A2B42F0F55243F1D3D7C9C00 /* LocationDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationDetailView.swift; sourceTree = "<group>"; };
+		A8784A24758A1A9A5DE921A4 /* GoldenHourWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GoldenHourWidgets.entitlements; sourceTree = "<group>"; };
+		AD9138880D930162B871FDDC /* GoldenHourTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GoldenHourTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF53A2D179BE6F8A440A02BC /* RatingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingView.swift; sourceTree = "<group>"; };
+		B21799846E8CC7BF3DD12F74 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BE80664E4080E353863DC37E /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		C106C0135239B3F812EA615F /* TimelineList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineList.swift; sourceTree = "<group>"; };
+		C1B3D3BF7742A70CE97FEB2C /* SolarCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolarCalculator.swift; sourceTree = "<group>"; };
+		C49B7C5ACDC3620D7F402EF1 /* SkyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyView.swift; sourceTree = "<group>"; };
+		DC58C7A4F367A2B28CBD08A1 /* SolarCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolarCalculatorTests.swift; sourceTree = "<group>"; };
+		E25AEA7B1D6199C342C32573 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		E4FC2752CE781DB73838813D /* WeatherLoadState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherLoadState.swift; sourceTree = "<group>"; };
+		EACDB63785C98301EC9F69BD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F33A3E72C700EA1B8055488A /* WeatherSummaryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherSummaryCard.swift; sourceTree = "<group>"; };
+		F8FD3F09D7A1CBA5DEDB727F /* TimeFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeFormat.swift; sourceTree = "<group>"; };
+		FA5B769C96832DD10BD1D621 /* PageHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageHeader.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		06105FA1AA43D5C74F003653 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				7F1FF8FEB84FA358C8B04B6A /* App */,
+				A568ACD5080CE6EFDA157948 /* Astro */,
+				54CDD881564C39C980394737 /* Forecast */,
+				733E8BEFFA7070FCA71A5216 /* Location */,
+				C65AB84B8B23CE49E5170645 /* Models */,
+				7213551D5B2C20A8AF32877C /* Notifications */,
+				705FEDEF1B802C4226817AA5 /* Rating */,
+				97C828AA6712BCF40FAC5D94 /* Util */,
+				08265F547D8ACB505F1122D3 /* Weather */,
+				A3BE3D6CAD37764AB1C6827A /* Widget */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		08265F547D8ACB505F1122D3 /* Weather */ = {
+			isa = PBXGroup;
+			children = (
+				A12746A4C779AC7A88611AE4 /* OpenMeteoClient.swift */,
+			);
+			path = Weather;
+			sourceTree = "<group>";
+		};
+		2990562132242EFEE3132C99 /* Forecast */ = {
+			isa = PBXGroup;
+			children = (
+				0FAD2BA1FF40D7B24D7DA96A /* ForecastView.swift */,
+				056884DD434CFC8380C1EFF0 /* ForecastViewModel.swift */,
+			);
+			path = Forecast;
+			sourceTree = "<group>";
+		};
+		29FD6A4292AC5EA8FA01D5CE /* GoldenHourWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				50E27D824C6F5467524AA7AF /* GoldenHourWidget.swift */,
+				A8784A24758A1A9A5DE921A4 /* GoldenHourWidgets.entitlements */,
+				EACDB63785C98301EC9F69BD /* Info.plist */,
+			);
+			path = GoldenHourWidgets;
+			sourceTree = "<group>";
+		};
+		33DC7812A9FD6B9C54681591 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1D63C1A0F14A5AB1A0687DDB /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		397A454C4E068A382863B39C /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				95C829659685D14C69ACF43F /* RootTabView.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		470B79AFB5144FC3096C6683 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8F59016B18E2A0C0EF551925 /* GoldenHourApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		49181D2E977F46A0419D799E /* Locations */ = {
+			isa = PBXGroup;
+			children = (
+				A2B42F0F55243F1D3D7C9C00 /* LocationDetailView.swift */,
+				121B7101A8573712883D7550 /* LocationsView.swift */,
+				58F370CC0616227549D4746A /* SearchLocationView.swift */,
+			);
+			path = Locations;
+			sourceTree = "<group>";
+		};
+		54CDD881564C39C980394737 /* Forecast */ = {
+			isa = PBXGroup;
+			children = (
+				3171E7B851739FF4531EBD5A /* ForecastBuilder.swift */,
+			);
+			path = Forecast;
+			sourceTree = "<group>";
+		};
+		54E5B064D07E668FEA8642ED = {
+			isa = PBXGroup;
+			children = (
+				C636B4CC056A055C0A531483 /* GoldenHour */,
+				F609230B15A4121666CDFAD4 /* GoldenHourTests */,
+				29FD6A4292AC5EA8FA01D5CE /* GoldenHourWidgets */,
+				A649891362A6DA6769D942BF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6B6E2AFEA37DB37ACA2E0478 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				6F27C92E81500EC15D002B5F /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		705FEDEF1B802C4226817AA5 /* Rating */ = {
+			isa = PBXGroup;
+			children = (
+				13129FA0D2770CC4888F8B47 /* RatingEngine.swift */,
+			);
+			path = Rating;
+			sourceTree = "<group>";
+		};
+		7213551D5B2C20A8AF32877C /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				58296761A38BB7F8CBB07CD1 /* NotificationScheduler.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		733E8BEFFA7070FCA71A5216 /* Location */ = {
+			isa = PBXGroup;
+			children = (
+				6DC70EDBEB3A01518F789D8C /* LocationProvider.swift */,
+			);
+			path = Location;
+			sourceTree = "<group>";
+		};
+		77AB03B550E136B338103C5B /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				23C2385E615E97AFC2AD4548 /* HeroCard.swift */,
+				C106C0135239B3F812EA615F /* TimelineList.swift */,
+				7D99DAB0A6DE71C24DF64565 /* TodayView.swift */,
+				F33A3E72C700EA1B8055488A /* WeatherSummaryCard.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		7F1FF8FEB84FA358C8B04B6A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8873AC64392339582D9249CC /* AppStore.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7F578C4429780654214A89B6 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				BE80664E4080E353863DC37E /* GlassCard.swift */,
+				FA5B769C96832DD10BD1D621 /* PageHeader.swift */,
+				AF53A2D179BE6F8A440A02BC /* RatingView.swift */,
+				663D7FD6054A18ACADFFD487 /* SkyPalette.swift */,
+				C49B7C5ACDC3620D7F402EF1 /* SkyView.swift */,
+				10B60CF19C673F44DCF795DE /* Theme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		89E3249D19BF8371B5893583 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				60CEC065C845F7C4730FE649 /* PlaceDayViewModel.swift */,
+				E4FC2752CE781DB73838813D /* WeatherLoadState.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		97C828AA6712BCF40FAC5D94 /* Util */ = {
+			isa = PBXGroup;
+			children = (
+				F8FD3F09D7A1CBA5DEDB727F /* TimeFormat.swift */,
+			);
+			path = Util;
+			sourceTree = "<group>";
+		};
+		A3BE3D6CAD37764AB1C6827A /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				825B32AD172DDE9A369EFE42 /* WidgetSnapshot.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		A568ACD5080CE6EFDA157948 /* Astro */ = {
+			isa = PBXGroup;
+			children = (
+				752968BA2902780443A7ED9D /* DayPlan.swift */,
+				C1B3D3BF7742A70CE97FEB2C /* SolarCalculator.swift */,
+			);
+			path = Astro;
+			sourceTree = "<group>";
+		};
+		A649891362A6DA6769D942BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1058C10DBF0A707047763B3B /* GoldenHour.app */,
+				AD9138880D930162B871FDDC /* GoldenHourTests.xctest */,
+				33798579004E72605665F24B /* GoldenHourWidgetsExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C636B4CC056A055C0A531483 /* GoldenHour */ = {
+			isa = PBXGroup;
+			children = (
+				470B79AFB5144FC3096C6683 /* App */,
+				06105FA1AA43D5C74F003653 /* Core */,
+				7F578C4429780654214A89B6 /* DesignSystem */,
+				D8CECF44A2500E8964044B7D /* Features */,
+				18210955FFBD05ABF10EB657 /* GoldenHour.entitlements */,
+				B21799846E8CC7BF3DD12F74 /* Info.plist */,
+			);
+			path = GoldenHour;
+			sourceTree = "<group>";
+		};
+		C65AB84B8B23CE49E5170645 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E25AEA7B1D6199C342C32573 /* AppSettings.swift */,
+				273745AC4A5F7CF1E9B17A88 /* ForecastDay.swift */,
+				8BA2EB2D73CB9D31470BC6D5 /* LightRating.swift */,
+				85A914E5A5ED562FC844696A /* SavedLocation.swift */,
+				45D5A58EBB9F3A922182F32C /* SkyPhase.swift */,
+				934BD3FC78EF8098FF711510 /* SunEvent.swift */,
+				52B1EC6379D69647860A153E /* WeatherSnapshot.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D8CECF44A2500E8964044B7D /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				2990562132242EFEE3132C99 /* Forecast */,
+				49181D2E977F46A0419D799E /* Locations */,
+				6B6E2AFEA37DB37ACA2E0478 /* Onboarding */,
+				397A454C4E068A382863B39C /* Root */,
+				33DC7812A9FD6B9C54681591 /* Settings */,
+				89E3249D19BF8371B5893583 /* Shared */,
+				77AB03B550E136B338103C5B /* Today */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		F609230B15A4121666CDFAD4 /* GoldenHourTests */ = {
+			isa = PBXGroup;
+			children = (
+				22C3ACFE067CBF6DB5127E4E /* NotificationSchedulerTests.swift */,
+				0F956FB50655A67D56182320 /* RatingEngineTests.swift */,
+				DC58C7A4F367A2B28CBD08A1 /* SolarCalculatorTests.swift */,
+			);
+			path = GoldenHourTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		18D8624F5905E13718CF3786 /* GoldenHour */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A568FD544A09E1DC682F0BE /* Build configuration list for PBXNativeTarget "GoldenHour" */;
+			buildPhases = (
+				9D2795D2767781214A7416FF /* Sources */,
+				1B08751BB62666B45E2C773A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DA02B77D857538F3A4CE3D87 /* PBXTargetDependency */,
+			);
+			name = GoldenHour;
+			packageProductDependencies = (
+			);
+			productName = GoldenHour;
+			productReference = 1058C10DBF0A707047763B3B /* GoldenHour.app */;
+			productType = "com.apple.product-type.application";
+		};
+		267DC7A8A6FA4DAD4B908B6B /* GoldenHourWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F916C20A80F8B9EB9A73F4A7 /* Build configuration list for PBXNativeTarget "GoldenHourWidgetsExtension" */;
+			buildPhases = (
+				F506E0CB2FBDDFD60824E471 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GoldenHourWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = GoldenHourWidgetsExtension;
+			productReference = 33798579004E72605665F24B /* GoldenHourWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		C4F7439A321AD6D8FAAB37EB /* GoldenHourTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 35016C947A984BC5ECED0728 /* Build configuration list for PBXNativeTarget "GoldenHourTests" */;
+			buildPhases = (
+				4CA395CDCF6447D7A70D054D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EC13C6945C08EC08990B890B /* PBXTargetDependency */,
+			);
+			name = GoldenHourTests;
+			packageProductDependencies = (
+			);
+			productName = GoldenHourTests;
+			productReference = AD9138880D930162B871FDDC /* GoldenHourTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		53263DD71922356D140FE775 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 77F393503D9E89A05ADF0298 /* Build configuration list for PBXProject "GoldenHour" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 54E5B064D07E668FEA8642ED;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A649891362A6DA6769D942BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				18D8624F5905E13718CF3786 /* GoldenHour */,
+				C4F7439A321AD6D8FAAB37EB /* GoldenHourTests */,
+				267DC7A8A6FA4DAD4B908B6B /* GoldenHourWidgetsExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4CA395CDCF6447D7A70D054D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65C111497C3B05121A1AB5DD /* NotificationSchedulerTests.swift in Sources */,
+				62E8874F4F52A44BD4950588 /* RatingEngineTests.swift in Sources */,
+				7BBF881C3377E2E79FE133B0 /* SolarCalculatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D2795D2767781214A7416FF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C25C7211B60A060CA33E5F55 /* AppSettings.swift in Sources */,
+				CEA02365746D0FFC2699A4CC /* AppStore.swift in Sources */,
+				B82F0F04D43A34315F717171 /* DayPlan.swift in Sources */,
+				07DCC8E5596167AB65E283FF /* ForecastBuilder.swift in Sources */,
+				11E12EB5634625D0723A15F0 /* ForecastDay.swift in Sources */,
+				7C1E3B849123DE9B8B4B4FDB /* ForecastView.swift in Sources */,
+				9CB14872C8826A12485FE58A /* ForecastViewModel.swift in Sources */,
+				DF0E2CF5B0C9D51F4DEA7A75 /* GlassCard.swift in Sources */,
+				6FB7CD062962A589EF7102A5 /* GoldenHourApp.swift in Sources */,
+				CEF64A889B0FE6F58367CC63 /* HeroCard.swift in Sources */,
+				BD9CB4D7A1D4B4D419ABD42C /* LightRating.swift in Sources */,
+				41A74EBD11F6CB2583DEED61 /* LocationDetailView.swift in Sources */,
+				17464C7F2CE872266A60910D /* LocationProvider.swift in Sources */,
+				59E0FE548F28D5AC87A1194E /* LocationsView.swift in Sources */,
+				3768E5F00AD6826A969CC2FB /* NotificationScheduler.swift in Sources */,
+				0AB9B987C543943332389974 /* OnboardingView.swift in Sources */,
+				1796EF2758107A807A82E4B4 /* OpenMeteoClient.swift in Sources */,
+				CFF78C123A74408C721CF89E /* PageHeader.swift in Sources */,
+				A4E499479936982F05B15164 /* PlaceDayViewModel.swift in Sources */,
+				532E2B58287F5205A9976311 /* RatingEngine.swift in Sources */,
+				D7DCF767393DC17D9A277289 /* RatingView.swift in Sources */,
+				116D085A60ADC499BDBC63D2 /* RootTabView.swift in Sources */,
+				9B8C1553513ACEEE196FF89E /* SavedLocation.swift in Sources */,
+				4833B3F6825BB1E9D7886F2D /* SearchLocationView.swift in Sources */,
+				DA61E5A27A569E3EA3606B2B /* SettingsView.swift in Sources */,
+				7A3D8C1036277D2ECF8CD191 /* SkyPalette.swift in Sources */,
+				5E3BEA2F86A647F5C5A47B87 /* SkyPhase.swift in Sources */,
+				06B367250343D798F9433E00 /* SkyView.swift in Sources */,
+				D81808CF96F24E06E0DC6AA9 /* SolarCalculator.swift in Sources */,
+				DC36EC1D544F580C3F1E51F4 /* SunEvent.swift in Sources */,
+				09FA9FE616E01962EA75A716 /* Theme.swift in Sources */,
+				17FB2BC8FA1CA54A639332DB /* TimeFormat.swift in Sources */,
+				F86859BDE42F0BB4290932FA /* TimelineList.swift in Sources */,
+				992EBBD9D5F30EB99F07C19E /* TodayView.swift in Sources */,
+				07BD201DC70EB8AE39F97427 /* WeatherLoadState.swift in Sources */,
+				CADDB17C4617846109A8EDF8 /* WeatherSnapshot.swift in Sources */,
+				A073CC741C6D9087CEF8657B /* WeatherSummaryCard.swift in Sources */,
+				7183AD1B22298CE61896C85C /* WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F506E0CB2FBDDFD60824E471 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				928DC9690A089907AE0E597F /* AppSettings.swift in Sources */,
+				1BBAC8CDB48732CCB39917EF /* AppStore.swift in Sources */,
+				5DC79F4A6EF6BE18F2A4089A /* DayPlan.swift in Sources */,
+				EB967C450FB45BF40EE516EB /* ForecastBuilder.swift in Sources */,
+				FE99ADE2D861FFC92D130961 /* ForecastDay.swift in Sources */,
+				6A1F8EDB0111C0A45E2DCCC5 /* GlassCard.swift in Sources */,
+				110A935C0FF7D2BD957ADDEF /* GoldenHourWidget.swift in Sources */,
+				4CA6F9815009D0A933529AB3 /* LightRating.swift in Sources */,
+				CF6E0F929F22DB525E28194E /* LocationProvider.swift in Sources */,
+				6DF6470B253838E73AD0F781 /* NotificationScheduler.swift in Sources */,
+				25D3A95871164FBE5456315F /* OpenMeteoClient.swift in Sources */,
+				8367575BB3FBEEBB51221A9A /* PageHeader.swift in Sources */,
+				D07DBB6DBDE4A6E26BDE7DF8 /* RatingEngine.swift in Sources */,
+				10ED418A8BAB4D855362959C /* RatingView.swift in Sources */,
+				0E382CDE3BB2A2226D10F8EB /* SavedLocation.swift in Sources */,
+				CE610BACF39494BC673A7D0E /* SkyPalette.swift in Sources */,
+				0B5F0E432814DE087D73F609 /* SkyPhase.swift in Sources */,
+				FDF2B19E89ABE45C7DAD52C4 /* SkyView.swift in Sources */,
+				1445239A434039CD5582DA1C /* SolarCalculator.swift in Sources */,
+				ACC962B7A278D10600DC4B75 /* SunEvent.swift in Sources */,
+				92AE8A97C2E00D78206B688F /* Theme.swift in Sources */,
+				39BC9B025857EA310B1F6319 /* TimeFormat.swift in Sources */,
+				A61743036C1D781A1B78C79C /* WeatherSnapshot.swift in Sources */,
+				864721C8CA9255FF6DA8D3FE /* WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DA02B77D857538F3A4CE3D87 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 267DC7A8A6FA4DAD4B908B6B /* GoldenHourWidgetsExtension */;
+			targetProxy = 668073A77260CF93F0F455A5 /* PBXContainerItemProxy */;
+		};
+		EC13C6945C08EC08990B890B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 18D8624F5905E13718CF3786 /* GoldenHour */;
+			targetProxy = DAB0EC15882E0F983979E591 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		02B4DC7442989BF2995E1CAC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		0F395B8B4B801667E1353058 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = NO;
+				CODE_SIGN_ENTITLEMENTS = GoldenHourWidgets/GoldenHourWidgets.entitlements;
+				INFOPLIST_FILE = GoldenHourWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tianshi.goldenhour.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1D69427C13004AA2F8C2C10F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = NO;
+				CODE_SIGN_ENTITLEMENTS = GoldenHour/GoldenHour.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = GoldenHour/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tianshi.goldenhour;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1D9655CD42C5B633BEF6E1A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = NO;
+				CODE_SIGN_ENTITLEMENTS = GoldenHourWidgets/GoldenHourWidgets.entitlements;
+				INFOPLIST_FILE = GoldenHourWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tianshi.goldenhour.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4285BD2EC40CD657DFE2F863 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = NO;
+				CODE_SIGN_ENTITLEMENTS = GoldenHour/GoldenHour.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = GoldenHour/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tianshi.goldenhour;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5A73D41763932B83AED01310 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tianshi.goldenhour.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoldenHour.app/GoldenHour";
+			};
+			name = Release;
+		};
+		85B45949D5219525BE7749A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EDD986AD08B5BE74C364B4F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tianshi.goldenhour.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoldenHour.app/GoldenHour";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		35016C947A984BC5ECED0728 /* Build configuration list for PBXNativeTarget "GoldenHourTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDD986AD08B5BE74C364B4F2 /* Debug */,
+				5A73D41763932B83AED01310 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		77F393503D9E89A05ADF0298 /* Build configuration list for PBXProject "GoldenHour" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85B45949D5219525BE7749A3 /* Debug */,
+				02B4DC7442989BF2995E1CAC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8A568FD544A09E1DC682F0BE /* Build configuration list for PBXNativeTarget "GoldenHour" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4285BD2EC40CD657DFE2F863 /* Debug */,
+				1D69427C13004AA2F8C2C10F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F916C20A80F8B9EB9A73F4A7 /* Build configuration list for PBXNativeTarget "GoldenHourWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D9655CD42C5B633BEF6E1A9 /* Debug */,
+				0F395B8B4B801667E1353058 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 53263DD71922356D140FE775 /* Project object */;
+}

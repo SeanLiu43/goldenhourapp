@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/GoldenHourTests-primary.dia",
+    "emit-module-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/GoldenHourTests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/GoldenHourTests-primary-emit-module.dia",
+    "pch" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/GoldenHourTests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/GoldenHourTests-primary.swiftdeps"
+  },
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHourTests/NotificationSchedulerTests.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/NotificationSchedulerTests.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/NotificationSchedulerTests.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/NotificationSchedulerTests.dia",
+    "index-unit-output-path" : "/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/NotificationSchedulerTests.o",
+    "llvm-bc" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/NotificationSchedulerTests.bc",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/NotificationSchedulerTests.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/NotificationSchedulerTests.swiftdeps",
+    "swiftmodule" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/NotificationSchedulerTests~partial.swiftmodule"
+  },
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHourTests/RatingEngineTests.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/RatingEngineTests.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/RatingEngineTests.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/RatingEngineTests.dia",
+    "index-unit-output-path" : "/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/RatingEngineTests.o",
+    "llvm-bc" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/RatingEngineTests.bc",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/RatingEngineTests.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/RatingEngineTests.swiftdeps",
+    "swiftmodule" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/RatingEngineTests~partial.swiftmodule"
+  },
+  "/Users/seanliu/workspace/goldenhourapp/GoldenHourTests/SolarCalculatorTests.swift" : {
+    "const-values" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/SolarCalculatorTests.swiftconstvalues",
+    "dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/SolarCalculatorTests.d",
+    "diagnostics" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/SolarCalculatorTests.dia",
+    "index-unit-output-path" : "/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/SolarCalculatorTests.o",
+    "llvm-bc" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/SolarCalculatorTests.bc",
+    "object" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/SolarCalculatorTests.o",
+    "swift-dependencies" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/SolarCalculatorTests.swiftdeps",
+    "swiftmodule" : "/Users/seanliu/workspace/goldenhourapp/build/Build/Intermediates.noindex/GoldenHour.build/Debug-iphonesimulator/GoldenHourTests.build/Objects-normal/arm64/SolarCalculatorTests~partial.swiftmodule"
+  }
+}
